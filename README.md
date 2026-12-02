@@ -95,9 +95,9 @@ Key takeaways:
 🔹 Adapt-or-not gates tuned on synthetic data never learn to abstain; calibrate them on real conditions instead.
 For anyone benchmarking TTA on natural shifts, the full suite is open: https://github.com/sri-godugu/tta-wacv2027
 
-- *The Architectural Parity Principle: Understanding Cross-Modal Correspondence in Multi-Modal Fusion* - ECCV 2026 (Under Review)
-- *The Reliability Prior — Reliability under Uncertainty must precede Optimization* — ICML 2026 (Positive Reviews)
-
+- *EQUAL INFORMATION IS NOT ENOUGH: ENCODER RANKINGS DEPEND ON INTERFACE REALIZATION* - ICLR 2027 (Awaiting final decision)
+  
+- *RaCoD: Ranking by Out-of-Fold Consensus for Single-Frame Radar Detection* — CVPR 2027 (Submitted)
 
 ---
 
