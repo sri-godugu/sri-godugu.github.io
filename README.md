@@ -4,7 +4,7 @@ PhD Researcher, Electrical & Computer Engineering
 Wayne State University
 
 **Research Interests:**  
-Multimodal Sensor Fusion | AI | ML | Deep Learning | Multitask NN | Autonomous Perception in Adverse Weather
+ML & Deep Learning Researcher | Computer Vision | Multimodal Representation Learning | Autonomous Perception in Adverse Weather | Applied AI
 
 ---
 
@@ -88,7 +88,7 @@ Structure-from-Motion pipeline for reconstructing 3D scenes from multi-view imag
 
 - *The Architectural Parity Principle: Understanding Cross-Modal Correspondence in Multi-Modal Fusion* - ECCV 2026 (Under Review)
 - *The Reliability Prior — Reliability under Uncertainty must precede Optimization* — ICML 2026 (Positive Reviews)
-- *HYDRABOT: Entropy-Gated Multitask Imitation Learning* - IROS 2026 (Under Review)
+
 
 ---
 
