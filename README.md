@@ -4,7 +4,7 @@ PhD Researcher, Electrical & Computer Engineering
 Wayne State University
 
 **Research Interests:**  
-ML & Deep Learning Researcher | Computer Vision | Multimodal Representation Learning | Autonomous Perception in Adverse Weather | Applied AI
+ML & Deep Learning Researcher | Computer Vision | Multimodal Representation Learning | Autonomous Perception | Applied AI
 
 ---
 
